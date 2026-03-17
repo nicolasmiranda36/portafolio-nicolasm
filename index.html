@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Nicolás Miranda - Full Stack Developer especializado en backend con React.js, Python, Java y bases de datos.">
+    <title>Nicolás Miranda | Full Stack Developer</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- =====================
+         Header & Navigation
+         ===================== -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <nav class="nav-links">
+            <a href="#about">Sobre mi</a>
+            <a href="#projects">Proyectos</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- =====================
+         Hero Section
+         ===================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Nicolas Miranda</h1>
+            <div class="typewriter-container">
+                <div class="hero-typewriter text-1">
+                    <h3>Full Stack Developer</h3>
+                </div>
+            </div>
+            <p>Especializado en desarrollo backend con React.js, Python, Java y bases de datos. Construyendo aplicaciones web escalables, eficientes y seguras.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Mis Proyectos</a>
+                <a href="assets/CV_NM_SJ.pdf" class="btn" target="_blank">
+                    Download CV <i class="fa-solid fa-file"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+         About Section
+         ===================== -->
+    <section id="about">
+        <h2 class="section-title">Sobre mi</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>¡Hola! Soy Nico, estudiante de ingeniería en computación de la Universidad Nacional de Córdoba y desarrollador Full Stack apasionado, especializado en desarrollo backend. Me gusta crear soluciones robustas, escalables y eficientes.</p>
+                <p>Mi experiencia incluye el diseño de API RESTful, arquitectura de bases de datos, despliegue en la nube e implementación de buenas prácticas de seguridad. Me mantengo en constante aprendizaje y me adapto a las nuevas tecnologías para ofrecer las mejores soluciones.</p>
+                <div class="skills-list">
+                    <div class="skill-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+                    <div class="skill-item"><i class="fa-solid fa-c"></i><span>C & C++</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-square-js"></i><span>JavaScript</span></div>
+                    <div class="skill-item"><i class="fa-solid fa-database"></i><span>PostgreSQL & MySQL</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-docker"></i><span>Docker & Kubernetes</span></div>
+                    <div class="skill-item"><i class="fa-brands fa-react"></i><span>React.js</span></div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="assets/image/photo.jpeg" alt="Nicolás Miranda">
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+        Projects Section
+        ===================== -->
+    <section id="projects">
+        <h2 class="section-title">Mis Proyectos</h2>
+        <div class="projects-grid">
+
+            <!-- Proyecto 1 -->
+            <div class="project-card">
+                <div class="project-img project-1">
+                    <i class="fas fa-server"></i>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">E-Commerce API</h3>
+                    <p class="project-description">A robust RESTful API for an e-commerce platform with user authentication, product management, and payment integration.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">JWT</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Cloud File Storage</h3>
+                    <p class="project-description">A secure cloud storage solution with file encryption, user management, and scalable architecture deployed on AWS.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">AWS S3</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto 3 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Real-time Analytics</h3>
+                    <p class="project-description">A real-time data processing and analytics platform with WebSocket connections and interactive dashboards.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Socket.io</span>
+                        <span class="tech-tag">Redis</span>
+                        <span class="tech-tag">React</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================
+    Contact Section
+    ===================== -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-text">
+                <p>Estoy abierto a nuevas oportunidades y proyectos interesantes. Si tienes alguna pregunta o simplemente quieres saludarme, ¡no dudes en contactarme!</p>
+                <p>También puedes conectarte conmigo en las redes sociales:</p>
+                <div class="social-links">
+                    <a href="https://github.com/nicolasmiranda36" class="social-link" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nicolas-miranda-a51415290/" class="social-link" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nicolasmiranda36@gmail.com" class="social-link" target="_blank">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="email-container">
+                    <span id="email-text" class="email-text">nicolasmiranda36@gmail.com</span>
+                    <button onclick="copyEmail()">
+                        <i class="fa-solid fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn form-btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- =====================
+        Footer
+        ===================== -->
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/nicolasmiranda36" class="social-link" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nicolas-miranda-a51415290/" class="social-link" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nicolasmiranda36@gmail.com" class="social-link" target="_blank">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+        <p class="copyright">© 2025 Nicolas Miranda. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
